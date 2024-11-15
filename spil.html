@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woof Wars: The Cat Chase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="billeder/kattehoved2.svg" alt="Logo">
+            </a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Forside</a></li>
+                <li><a href="spil.html">Spil</a></li>
+                <li><a href="grafik.html">Grafik</a></li>
+                <li><a href="assets.html">Assets</a></li>
+                <li><a href="teknik.html">Teknik</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div id="screen">
+            <div id="game">
+                <div id="game_background"></div>
+                <div id="game_elements">
+                    <div id="kattehoved_container1">
+                        <div id="kattehoved_sprite1"></div>
+                    </div>
+                    <!-- <div id="kattehoved_container2">
+                        <div id="kattehoved_sprite2"></div>
+                    </div> -->
+                    <div id="lort_container">
+                        <div id="lort_sprite"></div>
+                    </div>
+                    <div id="game_foreground"></div>
+                    <div id="game_ui">
+                        <div id="score_board">
+                            <div id="point_vis">Points: 0</div>
+                        </div>
+                        <div id="life_board">
+                            <div id="liv1"></div>
+                            <div id="liv2"></div>
+                            <div id="liv3"></div>
+                        </div>
+                        <div id="time_board">
+                            <div id="time_container">
+                                <div id="time_sprite"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="start"></div>
+                <div id="game_over"></div>
+                <div id="level_complete"></div>
+            </div>
+        </div>
+    </main>
+    <footer></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

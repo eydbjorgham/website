@@ -1,0 +1,292 @@
+/***** Spil setup *****/
+#screen {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#start {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+#game_over {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("billeder/game_over.svg");
+  display: none;
+}
+
+#level_complete {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("billeder/you_win.svg");
+  display: none;
+}
+
+#game_background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("billeder/spil.svg");
+  background-size: cover;
+}
+
+#game_elements {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#kattehoved_container1 {
+  width: 8%;
+  aspect-ratio: 120/110;
+  position: absolute;
+  z-index: 2;
+}
+
+#kattehoved_sprite1 {
+  width: 100%;
+  height: 100%;
+  background-image: url("billeder/kattehoved1.svg");
+  background-size: cover;
+}
+
+/* #kattehoved_container2 {
+  width: 8%;
+  aspect-ratio: 3/3;
+  position: absolute;
+  top: 31%;
+  left: 64%;
+}
+
+#kattehoved_sprite2 {
+  width: 100%;
+  height: 100%;
+  background-image: url("billeder/kattehoved2.svg");
+  background-size: cover;
+} */
+
+#lort_container {
+  width: 8%;
+  aspect-ratio: 120/110;
+  position: absolute;
+}
+
+#lort_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url("billeder/lort.svg");
+  background-size: cover;
+}
+
+#game_ui {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+#time_board {
+  width: 100%;
+  aspect-ratio: 5/1;
+  position: absolute;
+  top: 8%;
+  left: 1%;
+  background-size: cover;
+}
+
+#time_container {
+  width: 10%;
+  aspect-ratio: 5/1;
+  border: solid forestgreen;
+  border-radius: 5px;
+}
+
+#time_sprite {
+  width: 100%;
+  height: 100%;
+  transform-origin: left;
+}
+
+#score_board {
+  width: 23%;
+  aspect-ratio: 400/150;
+  position: absolute;
+  top: 14%;
+  left: 1%;
+  background-size: cover;
+}
+
+#life_board {
+  width: 11%;
+  aspect-ratio: 50/15;
+  position: absolute;
+  top: 1%;
+  left: 1%;
+  background-size: cover;
+  display: flex;
+  gap: 2%;
+}
+
+#liv1,
+#liv2,
+#liv3 {
+  width: 100%;
+  background-image: url(billeder/hjerte.svg);
+  background-size: cover;
+}
+
+#liv1.gray,
+#liv2.gray,
+#liv3.gray {
+  filter: grayscale(80%);
+}
+
+/***** Animationer *****/
+.fald {
+  animation-name: fald_kf;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes fald_kf {
+  0% {
+    translate: 0 -300%;
+  }
+
+  100% {
+    translate: 0 900%;
+  }
+}
+
+.spin {
+  animation-name: spin_kf;
+  animation-duration: 1s;
+  animation-iteration-count: 1;
+}
+@keyframes spin_kf {
+  100% {
+    rotate: 360deg;
+    transform: scale(0);
+  }
+}
+
+.frys {
+  animation-play-state: paused;
+}
+
+.forsvind {
+  animation-name: forsvind_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: 1;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes forsvind_kf {
+  0% {
+    scale: 1;
+    opacity: 1;
+  }
+
+  50% {
+    scale: 1.3;
+  }
+
+  100% {
+    scale: 1;
+    opacity: 0;
+  }
+}
+
+.pos1 {
+  left: 20%;
+}
+
+.pos2 {
+  left: 35%;
+}
+.pos3 {
+  left: 40%;
+}
+
+.pos4 {
+  left: 50%;
+}
+
+.pos5 {
+  left: 60%;
+}
+
+.pos6 {
+  left: 70%;
+}
+
+.pos7 {
+  left: 72%;
+}
+
+.pos8 {
+  left: 76%;
+}
+
+.pos9 {
+  left: 80%;
+}
+
+.pos10 {
+  left: 84%;
+}
+
+.pos11 {
+  left: 88%;
+}
+
+.time {
+  animation-name: time_kf;
+  animation-duration: 12s;
+  animation-iteration-count: 1;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes time_kf {
+  0% {
+    scale: 1 1;
+    background-color: limegreen;
+  }
+  50% {
+    background-color: orange;
+  }
+  100% {
+    scale: 0 1;
+    background-color: red;
+  }
+}
