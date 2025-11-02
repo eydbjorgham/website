@@ -1,27 +1,257 @@
-.baggrundspic {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  height: 50%;
-  width: 50%;
-}
-
-/***** Menu *****/
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+body {
+  background-image: linear-gradient(rgb(210, 180, 140), rgb(255, 255, 255));
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1,
+h2,
+p {
+  font-family: "Sour Gummy", sans-serif;
+  font-weight: 800;
+  color: rgb(80, 43, 23);
+}
+
+/**** Forside ****/
+.hero-container {
+  position: relative; /* Gør det muligt at placere teksten relativt til containeren */
+  width: 100%;
+  height: auto;
+}
+
+.forsidepic {
+  width: 100%;
+  height: auto;
+  object-fit: cover; /* Sørger for, at billedet bevarer sin proportion */
+}
+
+.hero-text {
+  position: absolute; /* Placer teksten ovenpå billedet */
+  top: 41%; /* Placer teksten i midten af containeren */
+  left: 66%; /* Centrer teksten vandret */
+  font-size: 1.1cqw;
+  width: 29%;
+}
+
+.custom-button img {
+  width: 40%; /* Juster størrelsen på knappen */
+  height: auto; /* Bevar proportionerne */
+  cursor: pointer; /* Gør det klart, at knappen kan klikkes */
+  transition: transform 0.3s; /* Giv knappen en lille hover-effekt */
+  position: relative;
+  top: 15%;
+  left: -209%;
+}
+
+.custom-button img:hover {
+  transform: scale(1.1); /* Forstør knappen lidt ved hover */
+}
+
+/**** Grafik ****/
+.grafiktitel {
+  margin-bottom: 3rem;
+}
+
+.grafiktitel img {
+  width: 50%;
+  margin-left: 18rem;
+}
+
+.grafiktekst h2 {
+  margin-top: 2rem;
+}
+
+.grafiktekst p {
+  font-weight: 400;
+}
+
+.stiludgangspunkt {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  margin-bottom: 3rem;
+  border: 5px solid rgb(80, 43, 23);
+  border-radius: 10px; /* Runde hjørner på kassen */
+  padding: 20px; /* Giver plads mellem kant og billeder */
+  background-color: transparent; /* Lys baggrundsfarve */
+}
+
+.stiludgangspunkt img {
+  width: 80%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  margin-left: 4rem;
+  border-radius: 15px; /* Runde hjørner */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Blød skygge */
+  transition: transform 0.3s, box-shadow 0.3s; /* Glidende effekt ved hover */
+}
+
+.stiludgangspunkt img:hover {
+  transform: scale(1.2); /* Forstør lidt ved hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Kraftigere skygge ved hover */
+}
+
+.grafiktekst {
+  margin-bottom: 3rem;
+}
+
+.skitser {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  border: 5px solid rgb(80, 43, 23);
+  border-radius: 15px; /* Runde hjørner på kassen */
+  padding: 20px; /* Giver plads mellem kant og billeder */
+  background-color: transparent; /* Lys baggrundsfarve */
+}
+
+.skitser img {
+  width: 73%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  rotate: -90deg;
+  margin-left: 80px;
+}
+
+/**** Assets ****/
+
+.assets1,
+.assets2,
+.assets3 {
+  margin-bottom: 1.5rem;
+}
+
+.baggrundspic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 3rem;
+  border: 5px solid rgb(80, 43, 23);
+  border-radius: 15px; /* Runde hjørner på kassen */
+  padding: 10px; /* Giver plads mellem kant og billeder */
+  background-color: transparent; /* Lys baggrundsfarve */
+}
+
+.baggrundspic img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s; /* Glidende effekt ved hover */
+}
+
+.baggrundspic img:hover {
+  transform: scale(1.2); /* Forstør lidt ved hover */
+}
+
+.hjerteknap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 3rem;
+  border: 5px solid rgb(80, 43, 23);
+  border-radius: 10px; /* Runde hjørner på kassen */
+  padding: 10px; /* Giver plads mellem kant og billeder */
+  background-color: transparent; /* Lys baggrundsfarve */
+}
+
+.hjerteknap img {
+  width: 45%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-left: 11rem;
+}
+
+.hoveder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 3rem;
+  border: 5px solid rgb(80, 43, 23);
+  border-radius: 10px; /* Runde hjørner på kassen */
+  padding: 10px; /* Giver plads mellem kant og billeder */
+  background-color: transparent; /* Lys baggrundsfarve */
+}
+
+.hoveder img {
+  width: 45%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-left: 11rem;
+}
+
+/**** Teknik ****/
+.teknik {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.teknik h2 {
+  margin-top: 7rem;
+}
+
+.teknik p {
+  font-weight: 400;
+}
+
+.teknik img {
+  margin-top: 3rem;
+  width: 68%;
+  height: 100%;
+  margin-left: 15rem;
+}
+
+.statemachine h1 {
+  margin-top: 5rem;
+  margin-bottom: 2rem;
+}
+
+.statemachine img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  margin-bottom: 3rem;
+}
+
+/***** Menu *****/
 header {
   position: sticky;
   top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px;
-  background-color: tan;
-  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  background-color: rgb(210, 180, 140);
+  box-shadow: 0 10px 10px rgba(30, 18, 1, 0.1);
+  z-index: 1;
 }
 
 .logo img {
@@ -39,6 +269,7 @@ nav {
   list-style: none;
   margin: 0;
   padding: 0;
+  z-index: 4;
 }
 
 .menu li {
@@ -52,14 +283,14 @@ nav {
 .menu a {
   display: block;
   padding: 10px;
-  color: #333333;
+  color: rgba(30, 18, 1);
   text-decoration: none;
   transition: color 0.3s;
   text-align: end;
 }
 
 .menu a:hover {
-  color: #ff0000;
+  color: white;
 }
 
 .burger {
@@ -78,7 +309,7 @@ nav {
 .burger {
   display: none;
 }
-@media screen and (max-width: 800px) {
+/* @media screen and (max-width: 800px) {
   .menu {
     display: none;
   }
@@ -102,9 +333,9 @@ nav {
 
   nav.active .menu {
     display: block;
-    background-color: #ffffff;
+    background-image: linear-gradient(rgb(210, 180, 140), rgb(255, 255, 255));
     position: absolute;
-    top: 94px;
+    top: 73px;
     left: 0;
     width: 100%;
     box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
@@ -117,5 +348,4 @@ nav {
 
   nav.active .menu a {
     font-size: 24px;
-  }
-}
+  } */

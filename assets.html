@@ -7,13 +7,18 @@
     <title>Woof Wars: The Cat Chase</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="layout.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <header>
         <div class="logo">
             <a href="index.html">
-                <img src="logo.png" alt="Logo">
+                <img src="billeder/kattehoved2.svg" alt="Logo">
             </a>
         </div>
         <nav>
@@ -33,7 +38,9 @@
     </header>
     <main>
         <div>
-            <h1>Baggrundsbillederne</h1>
+            <div>
+                <h1 class="assets1">Baggrundsbillederne</h1>
+            </div>
             <div class="baggrundspic">
                 <img src="billeder/spil2.svg" alt="Spil">
                 <img src="billeder/you_win2.svg" alt="Vinder">
@@ -42,23 +49,36 @@
             </div>
         </div>
         <div>
-            <h1>Elementer</h1>
+            <h1 class="assets2">Elementer</h1>
             <div class="hjerteknap">
                 <img src="billeder/hjerte.svg" alt="Hjerte">
                 <img src="billeder/knap.svg" alt="Knap">
             </div>
         </div>
         <div>
-            <h1>Elementer</h1>
+            <h1 class="assets3">Elementer</h1>
             <div class="hoveder">
                 <img src="billeder/kattehoved1.svg" alt="Kitty1">
                 <img src="billeder/kattehoved2.svg" alt="Kitty2">
                 <img src="billeder/lort.svg" alt="Lort">
             </div>
         </div>
+        <div>
+            <h1>Lyde</h1>
+            <div>
+                <audio src="lyde/puppy-love-waltz.mp3" id="puppy_love_sound" controls></audio>
+                <audio src="lyde/gameover.mp3" id="gameover_sound" controls></audio>
+                <audio src="lyde/level_complete.mp3" id="level_complete_sound" controls></audio>
+                <audio src="lyde/kat1.mp3" id="kat1_sound" controls></audio>
+                <audio src="lyde/kat2.mp3" id="kat2_sound" controls></audio>
+                <audio src="lyde/kat3.mp3" id="kat3_sound" controls></audio>
+                <audio src="lyde/lort1.mp3" id="lort1_sound" controls></audio>
+            </div>
+        </div>
     </main>
     <footer></footer>
     <script src="script.js"></script>
+    <script src="menu.js"></script>
 </body>
 
 </html>

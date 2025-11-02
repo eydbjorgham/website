@@ -7,6 +7,11 @@
     <title>Woof Wars: The Cat Chase</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="layout.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
@@ -39,11 +44,23 @@
                     <div id="kattehoved_container1">
                         <div id="kattehoved_sprite1"></div>
                     </div>
-                    <!-- <div id="kattehoved_container2">
+                    <div id="kattehoved_container2">
                         <div id="kattehoved_sprite2"></div>
-                    </div> -->
-                    <div id="lort_container">
-                        <div id="lort_sprite"></div>
+                    </div>
+                    <div id="kattehoved_container3">
+                        <div id="kattehoved_sprite3"></div>
+                    </div>
+                    <div id="lort_container1">
+                        <div id="lort_sprite1"></div>
+                    </div>
+                    <div id="lort_container2">
+                        <div id="lort_sprite2"></div>
+                    </div>
+                    <div id="lort_container3">
+                        <div id="lort_sprite3"></div>
+                    </div>
+                    <div id="lort_container4">
+                        <div id="lort_sprite4"></div>
                     </div>
                     <div id="game_foreground"></div>
                     <div id="game_ui">
@@ -62,14 +79,37 @@
                         </div>
                     </div>
                 </div>
-                <div id="start"></div>
-                <div id="game_over"></div>
-                <div id="level_complete"></div>
+                <div id="start">
+                    <div id="start_tekst">
+                        <p>Hjælp mig med at fange de</p>
+                        <p>onde katte i min drøm!</p>
+                    </div>
+                    <div id="start_knap"></div>
+
+                </div>
+                <div id="game_over">
+                    <div id="game_over_tekst">
+                        <div id="genstart_knap"></div>
+                    </div>
+                </div>
+                <div id="level_complete">
+                    <div id="spil_igen_knap"></div>
+                </div>
             </div>
+        </div>
+        <div>
+            <audio src="lyde/puppy-love-waltz.mp3" id="puppy_love_sound" autoplay></audio>
+            <audio src="lyde/gameover.mp3" id="gameover_sound" autoplay></audio>
+            <audio src="lyde/level_complete.mp3" id="level_complete_sound" autoplay></audio>
+            <audio src="lyde/kat1.mp3" id="kat1_sound" autoplay></audio>
+            <audio src="lyde/kat2.mp3" id="kat2_sound" autoplay></audio>
+            <audio src="lyde/kat3.mp3" id="kat3_sound" autoplay></audio>
+            <audio src="lyde/lort1.mp3" id="lort1_sound" autoplay></audio>
         </div>
     </main>
     <footer></footer>
     <script src="script.js"></script>
+    <script src="menu.js"></script>
 </body>
 
 </html>

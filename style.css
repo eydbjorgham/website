@@ -3,6 +3,8 @@
   width: 100%;
   aspect-ratio: 16/9;
   position: relative;
+  overflow: hidden;
+  container-type: inline-size;
 }
 
 #game {
@@ -19,7 +21,38 @@
   position: absolute;
   top: 0;
   left: 0;
-  display: none;
+  background-image: url("billeder/titel.svg");
+  background-size: cover;
+  z-index: 1000;
+}
+
+#start_tekst {
+  position: relative;
+  font-size: 2.3cqw;
+  top: 46%;
+  left: 65%;
+}
+
+#start_knap {
+  background-image: url("billeder/knap.svg");
+  aspect-ratio: 140/120;
+  background-size: cover;
+  position: absolute;
+  width: 12%;
+  top: 66%;
+  left: 5%;
+  cursor: pointer;
+  animation-name: pulse_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
+
+@keyframes pulse_kf {
+  100% {
+    scale: 1.2;
+  }
 }
 
 #game_over {
@@ -29,7 +62,30 @@
   top: 0;
   left: 0;
   background-image: url("billeder/game_over.svg");
-  display: none;
+  background-size: cover;
+  z-index: 1000;
+}
+
+#genstart_knap {
+  background-image: url("billeder/knap.svg");
+  aspect-ratio: 140/120;
+  background-size: cover;
+  position: absolute;
+  width: 12%;
+  top: 73%;
+  left: 48%;
+  cursor: pointer;
+  animation-name: pulse_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
+
+@keyframes pulse_kf {
+  100% {
+    scale: 1.2;
+  }
 }
 
 #level_complete {
@@ -39,6 +95,33 @@
   top: 0;
   left: 0;
   background-image: url("billeder/you_win.svg");
+  background-size: cover;
+  z-index: 1000;
+}
+
+#spil_igen_knap {
+  background-image: url("billeder/knap.svg");
+  aspect-ratio: 140/120;
+  background-size: cover;
+  position: absolute;
+  width: 12%;
+  top: 73%;
+  left: 44%;
+  cursor: pointer;
+  animation-name: pulse_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
+}
+
+@keyframes pulse_kf {
+  100% {
+    scale: 1.2;
+  }
+}
+
+.skjul {
   display: none;
 }
 
@@ -60,42 +143,53 @@
   left: 0;
 }
 
-#kattehoved_container1 {
+#kattehoved_container1,
+#kattehoved_container2 {
   width: 8%;
   aspect-ratio: 120/110;
   position: absolute;
-  z-index: 2;
+  top: -20%;
+  z-index: 1;
 }
 
-#kattehoved_sprite1 {
+#kattehoved_sprite1,
+#kattehoved_sprite2 {
   width: 100%;
   height: 100%;
   background-image: url("billeder/kattehoved1.svg");
   background-size: cover;
 }
 
-/* #kattehoved_container2 {
+#kattehoved_container3 {
   width: 8%;
-  aspect-ratio: 3/3;
+  aspect-ratio: 120/110;
   position: absolute;
   top: 31%;
   left: 64%;
+  z-index: 1;
 }
 
-#kattehoved_sprite2 {
+#kattehoved_sprite3 {
   width: 100%;
   height: 100%;
   background-image: url("billeder/kattehoved2.svg");
   background-size: cover;
-} */
+}
 
-#lort_container {
+#lort_container1,
+#lort_container2,
+#lort_container3,
+#lort_container4 {
   width: 8%;
   aspect-ratio: 120/110;
   position: absolute;
+  top: -20%;
 }
 
-#lort_sprite {
+#lort_sprite1,
+#lort_sprite2,
+#lort_sprite3,
+#lort_sprite4 {
   width: 100%;
   height: 100%;
   background-image: url("billeder/lort.svg");
@@ -133,6 +227,26 @@
   transform-origin: left;
 }
 
+.time {
+  animation-name: time_kf;
+  animation-duration: 30s;
+  animation-fill-mode: both;
+  animation-timing-function: linear;
+  animation-iteration-count: 1;
+}
+
+@keyframes time_kf {
+  0% {
+    transform: scaleY(1);
+    background-color: lime;
+  }
+
+  100% {
+    transform: scaleY(0.5);
+    background-color: yellow;
+  }
+}
+
 #score_board {
   width: 23%;
   aspect-ratio: 400/150;
@@ -140,6 +254,7 @@
   top: 14%;
   left: 1%;
   background-size: cover;
+  font-size: 3cqw;
 }
 
 #life_board {
@@ -161,6 +276,14 @@
   background-size: cover;
 }
 
+#liv {
+  position: absolute;
+  bottom: 17%;
+  left: 26%;
+  font-size: 2rem;
+  font-family: monospace;
+}
+
 #liv1.gray,
 #liv2.gray,
 #liv3.gray {
@@ -174,6 +297,22 @@
   animation-iteration-count: infinite;
   animation-timing-function: linear;
   animation-fill-mode: both;
+}
+
+.speed1 {
+  animation-duration: 4s;
+}
+
+.speed2 {
+  animation-duration: 3s;
+}
+
+.speed3 {
+  animation-duration: 2s;
+}
+
+.speed4 {
+  animation-duration: 2.5s;
 }
 
 @keyframes fald_kf {
